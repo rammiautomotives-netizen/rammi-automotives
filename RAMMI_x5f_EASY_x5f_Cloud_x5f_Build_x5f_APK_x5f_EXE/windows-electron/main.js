@@ -1,0 +1,1 @@
+const {app,BrowserWindow}=require("electron");const APP_URL="https://www.meta.ai/share/a/3d24f253-a424-447c-9ca0-e9633675d042";function w(){const win=new BrowserWindow({width:1400,height:900,autoHideMenuBar:true});win.maximize();win.loadURL(APP_URL);}app.whenReady().then(w);app.on("window-all-closed",()=>app.quit());
